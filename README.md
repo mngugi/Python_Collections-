@@ -5224,3 +5224,35 @@ The `.describe()` method generates summary statistics for numeric columns:
 * Std: Standard deviation (a measure of spread).
 * Min/Max: Minimum and maximum values.
 * 25%/50%/75%:Percentiles (25th, median, and 75th).
+
+---
+### Question 28
+
+**Code**
+```pyhthon
+
+num = 5
+
+if (num == 5):
+    num += 1
+    print("1")
+
+    if num == 6:
+        print("2")
+
+else:
+    print("3")            
+
+print('---------------')
+
+i = 0
+while i < 5:
+    print(i, end= "")
+    i += 1
+    if i == 3:
+        break
+    else:
+        print(0,'\n')   
+
+```
+
