@@ -80,8 +80,8 @@ This project is licensed under the MIT License.
 """
 Spyder Editor
 Author : Mwangi
-Purpose : Simple hello world function
-programming starts at function modules
+Purpose: Simple hello world function
+Programming starts with the function modules
 """
 def Hello():
     p = ("Hello World Coders")
