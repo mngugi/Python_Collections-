@@ -93,9 +93,9 @@ print("Call the phrase in the function:", Hello())
 
 This code demonstrates how to define and call a function in Python.
 
-A function is a block of code that performs a specific task and can be called by name. In Python, you can define a function using the `def` keyword, followed by the function name and a set of parentheses `()`. The code block inside the function is indented.
+A function is a block of code that performs a specific task and can be called by name. In Python, you can define a function using the `def` keyword, followed by the function name and a set of parentheses- `()`. The code block inside the function is indented.
 
-In this code, the function `Hello()` simply returns the string `"Hello World Coders"`. To call the function, you can use its name followed by parentheses `()`. When the function is called, the code inside the function will be executed and the returned value will be printed.
+In this code, the function `Hello()` simply returns the string `"Hello World Coders"`. To call the function, you can use its name followed by parentheses `()`. When the function is called, the code inside the function will be executed, and the returned value will be printed.
 
 Functions can also take arguments, which are values that can be passed to the function when it is called. The arguments are placed inside the parentheses in the function definition, and can be used inside the function as variables.
 Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
@@ -110,7 +110,7 @@ Overall, functions are a useful tool for organizing and reusing code in your pro
 """
 Spyder Editor
 Author : Mwangi
-Purpose : a program to print pythons keywords 
+Purpose: a program to print Python keywords 
 """
 import keyword 
 print('Python Keywords are:')
@@ -124,7 +124,7 @@ In this code, the import statement is used to import the keyword module, and the
 
 The output of this code will be a list of all the keywords in Python, such as `and, as, assert, break, class, continue, def, del, elif, else, except, False, finally, for, from, global, if, import, in, is, lambda, None, nonlocal, not, or, pass, raise, return, True, try, while, and with.` These keywords are reserved words in Python and cannot be used as variable names or function names.
 
-### Alternatively use a Function Method
+### Alternatively, use a Function Method
 
 ```python
 
