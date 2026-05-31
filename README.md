@@ -50,8 +50,8 @@
 - Use `Counter` to tally elements quickly
 - Leverage `defaultdict` for auto-initializing containers
 - Maintain order with `OrderedDict` (Python <3.7)
-- Efficient queue handling with `deque`
-- Create lightweight record-like classes with `namedtuple`
+- Efficient queue handling with `deque.`
+- Create lightweight record-like classes with `namedtuple.`
 
 ---
 
