@@ -151,14 +151,14 @@ Python Keyword lists: ['and', 'as', 'assert', 'async', 'await', 'break', 'class'
 ## mathOperators.py
 **Code:**
 ```python 
-# Basic level mathematics using python
+# Basic level mathematics using Python
 # Author mwangi ngugi
 
 # Addition examples 
 print ( " ---- Addition a =  (1+2) and (ai = -1+2.5) ---- " )
 a = 1 + 2
 ai= -1 + 2.5
-print('Answers',  a , ',' , ai)
+print('Answers',  a, ',', ai)
 
 #Subtraction examples 
 print ( "---- Subtraction b=(31-2) and bi=( -9-9) ----" )
