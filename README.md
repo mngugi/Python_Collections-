@@ -236,7 +236,7 @@ In Python, the order of operations follows the standard order of operations (PED
 **Using Functions**
 
 ```python
-# reusing the same code but in python functions()
+# reusing the same code but in Python functions()
 print ( " Addition a =  (1+2) and (ai = -1+2.5) " )
 
 def Addition():
