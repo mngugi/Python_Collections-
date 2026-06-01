@@ -196,19 +196,19 @@ print('Answers', e , ',' , ei)
 print(" ---- Remainder  f = ( 7%3 ) and fi = (0.8%0.6) ---- ")
 f = ( 7%3 )
 fi = (0.8%0.6)
-print('Aswers', f , ',' , fi)
+print('Answers', f, ',', fi)
 
 # Exponential examples
 print(" ---- Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4)) ---- ")
 g = 5**4 
 gi = 9 **(1/4)
-print('Answers', g , ',' , gi)
+print('Answers', g, ',', gi)
 
 # Combinations PEDMAS or BODMAS
 print ( " ---- Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) + 24**2 / 10  ---- " )
 h = 5**2 + 4/2 - 10 
 hi = 24+6 - (12 -3) + 24**2 / 10
-print('Answers', h , ',' , hi)             
+print('Answers', h, ',', hi)             
 
 print ( " *************** End ****************" )
 
