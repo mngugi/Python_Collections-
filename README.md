@@ -406,13 +406,13 @@ print(sqrtarr)
 
 print(" ")
 print (" ================================ ")
-print (" Multidimentional operations: ")
+print ("Multidimensional operations: ")
 
 Arr= np.arange(0,8).reshape(2,4)
 print(Arr)
 
 print(" ")
-print ("Multidimentional array multiplied by ones: ")
+print ("Multidimensional array multiplied by ones: ")
 Arr2= np.ones((2,4))
 print(Arr2)
 
