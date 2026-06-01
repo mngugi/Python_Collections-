@@ -183,8 +183,8 @@ print('Answers', d , ',' , di)
 The floor division operator divides the first number by the second
 number and then rounds down the result to the next lowest integer. This
 becomes interesting when one of the numbers is negative.
-Reference Source : DOING MATH WITH PYTHON
-USE PROGRAMMING TO EXPLORE ALGEBRA ,STATISTICS , CALCULUS , AND MORE! page 3
+Reference Source: DOING MATH WITH PYTHON
+USE PROGRAMMING TO EXPLORE ALGEBRA, STATISTICS, CALCULUS, AND MORE! page 3
 AMIT SAHA 
 '''
 print(" *** Floor Division  d = ( 9//2.5 ) and di = (0.75//0.5) ---- ")
