@@ -1881,7 +1881,6 @@ bt= Button(r, text='Read', command= open_file)
 bt.pack(side = TOP, pady = 50)    
     
     
-
 r.mainloop()
 
 ```
