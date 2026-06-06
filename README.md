@@ -316,9 +316,9 @@ Floor Division  d = ( 9//2.5 ) and di = (0.75//0.5)
 Remainder  f = ( 7%3 ) and fi = (0.8%0.6) 
 [Modulo Answers 1, 0.19999999999999973
 Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4))
-[Exponential Answers 625 , 2.080083823051904
+[Exponential Answers 625, 2.080083823051904
 Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) + 24**2 / 10
-[PEDMAS or BODMAS Answers 11.0 , 212.8 
+[PEDMAS or BODMAS Answers 11.0, 212.8 
 
 *************** End ****************
 
