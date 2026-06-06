@@ -294,7 +294,7 @@ print ( "Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) 
 def pedmas():
     h = 5**2 + 4/2 - 10 
     hi = 24+6 - (12 -3) + 24**2 / 10
-    print('[PEDMAS or BODMAS Answers', h , ',' , hi,'\n')
+    print('[PEDMAS or BODMAS Answers', h, ',', hi,'\n')
 pedmas()
 
 print ( " *************** End ****************" )
