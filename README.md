@@ -306,15 +306,15 @@ The alternative code provided implements the basic mathematical operations such 
 ```python
 
 Addition a =  (1+2) and (ai = -1+2.5) 
-[Addition Answers:  3 , 1.5
+[Addition Answers:  3, 1.5
 Subtraction b=(31-2) and bi=( -9-9) 
-[Subtraction Answers 29 , -18
+[Subtraction Answers 29, -18
 Multiply c=(4*20) and ci=( 2.5 * 6.5)
-[Multiplication Answers 80 , 16.25
+[Multiplication Answers 80, 16.25
 Floor Division  d = ( 9//2.5 ) and di = (0.75//0.5)
-[Floor Answers 3.0 , 1.0
+[Floor Answers 3.0, 1.0
 Remainder  f = ( 7%3 ) and fi = (0.8%0.6) 
-[Modulo Answers 1 , 0.19999999999999973
+[Modulo Answers 1, 0.19999999999999973
 Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4))
 [Exponential Answers 625 , 2.080083823051904
 Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) + 24**2 / 10
