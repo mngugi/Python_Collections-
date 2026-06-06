@@ -278,7 +278,7 @@ print("Remainder  f = ( 7%3 ) and fi = (0.8%0.6) ")
 def modulo():
     f = ( 7%3 )
     fi = (0.8%0.6)
-    print('[Modulo Answers', f , ',' , fi)
+    print('[Modulo Answers', f, ',', fi)
 modulo()
 
 # Exponential examples
@@ -286,7 +286,7 @@ print("Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4))")
 def exponential():
     g = 5**4 
     gi = 9 **(1/4)
-    print('[Exponential Answers', g , ',' , gi)
+    print('[Exponential Answers', g, ',', gi)
 exponential()
 
 # Combinations PEDMAS or BODMAS
