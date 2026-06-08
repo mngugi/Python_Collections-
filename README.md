@@ -557,7 +557,7 @@ array2 = arr.array('i', [2, 3, 4, 5, 4])
 
 add_arrays(array1, array2)
 print ("---------------------------------------------------- ")
-#Division of the arrays to each element of the array
+#Division of the arrays into each element of the array
 print (" Divide the 2 arrays: \n")
 def add_arrays(array1, array2):
     sum_array = [x / y for x, y in zip(array1, array2)]
