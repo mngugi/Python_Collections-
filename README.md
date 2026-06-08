@@ -780,7 +780,7 @@ print(xyi)
 
 import numpy as np
 import math
-print ("Array of :")
+print ("Array of:")
 arr = np.arange(5)
 print(arr)
 
