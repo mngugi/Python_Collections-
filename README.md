@@ -1432,8 +1432,8 @@ This code imports the Fraction class from the fractions module and creates a new
 
 When you run this code, it will print the fraction as a string, like this:
 
-`Printed answer is : 1/2`
-The Fraction class has a number of useful methods that you can use to perform operations on fractions, such as addition, subtraction, multiplication, and division. 
+`Printed answer is: 1/2`
+The Fraction class has several useful methods that you can use to perform operations on fractions, such as addition, subtraction, multiplication, and division. 
 
 For example, you can add two fractions like this:
 
@@ -1453,8 +1453,8 @@ You can also use the Fraction class to convert a decimal number to a fraction. F
 ---
 ## Classes in Python
 
-Purpose : this is  classes and objects in python 
-Other than functions Python is an Object Oriented Language.In Python everything is an object both in properties and methods. 
+Purpose: These are  classes and objects in Python 
+Other than functions, Python is an object-oriented language. In Python, everything is an object, both in properties and methods. 
 
 ##  **ClassesObjetcs.py**
 **Code:**
