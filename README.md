@@ -471,7 +471,7 @@ array2 = arr.array('i', [2, 3, 4, 5, 4])
 
 add_4(array1, array2)
 print ("---------------------------------------------------- ")
-# Subtract 4 to each element of the array
+# Subtract 4 from each element of the array
 print ("\nSubtract operator -4: \n")
 def add_4(array1, array2):
     updated_array1 = [x - 4 for x in array1]
