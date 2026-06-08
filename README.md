@@ -945,15 +945,15 @@ for i in 'Pandas':
     
     print ('\r')
     
-    print ("is",''is'') # if a letter value is found and correct print is True
+    print ("is",'' is'') # if a letter value is found and correct, print is True
 ```
 This code demonstrates how to use the in and is keywords in Python.
 
-The in keyword is used to check if a value is contained in a container, such as a list, tuple, or string. In the first example, the `in` keyword is used to check if the string `"a"` is contained in the string `"Pandas"`. If the value is found, the condition is `True`, and the code block `print("there are 2 a letters in the word pandas")` is executed. If the value is not found, the condition is `False` and the code block `print(" Panda is a python data science package")` is executed instead.
+The in keyword is used to check if a value is contained in a container, such as a list, tuple, or string. In the first example, the `in` keyword is used to check if the string `"a"` is contained in the string `"Pandas"`. If the value is found, the condition is `True`, and the code block `print("there are 2 a letters in the word pandas")` is executed. If the value is not found, the condition is `False` and the code block `print(" Panda is a Python data science package")` is executed instead.
 
 The for loop in the second example iterates over the characters in the string `"Pandas"` and prints each character.
 
-The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False.Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
+The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False. Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
 
 ---
 ## inputexample.py 
