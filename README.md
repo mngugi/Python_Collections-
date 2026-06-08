@@ -864,7 +864,7 @@ print (False or True)
 print('-----------------')
 print (False or False)
 print('-----------------')
-# print the ANd logical operation 
+# print the AND logical operation 
 print('-------And----------')
 print (True and True)
 print('-----------------')
