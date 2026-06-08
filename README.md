@@ -743,7 +743,7 @@ display_array(modulus_four(array2))
 
 ```
 
-This code separates the creation of the arrays from the operations performed on them, which makes the code more readable and easier to understand. The use of descriptive function names and the display_array function make it clear what each operation does and what the resulting arrays look like.
+This code separates the creation of the arrays from the operations performed on them, which makes the code more readable and easier to understand. The use of descriptive function names and the display_array function makes it clear what each operation does and what the resulting arrays look like.
 
 
 ---
