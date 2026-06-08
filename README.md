@@ -851,7 +851,7 @@ The find_median() function takes a dataset as input, arranges it in ascending or
 """
 Spyder Editor
 Author : Mwangi
-Purpose : a simple program to compute a simple truth and false 
+Purpose: a simple program to compute true and false 
 """
 
 # print the OR logical operation 
