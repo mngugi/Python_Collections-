@@ -810,7 +810,7 @@ print(arr)
 ### Median 
 
 ```Html
-an algorithm to find the median of a given dataset:
+An algorithm to find the median of a given dataset:
 
     1. Arrange the dataset in ascending order.
     2. Check if the number of values in the dataset is odd or even:
@@ -820,7 +820,7 @@ an algorithm to find the median of a given dataset:
 
 
 ```
-Here is the python code
+Here is the Python code
 
 ```Python
 
