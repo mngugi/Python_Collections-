@@ -932,8 +932,8 @@ Here's how the code works step by step:
 """
 Spyder Editor
 Author : Mwangi
-Purpose : the 'in ' and 'is' are keywords in python :
-    - in checks if a container contains a vlaue
+Purpose: the 'in ' and 'is' are keywords in Python:
+    - in checks if a container contains a value
     - is used to test object identity
 """
 if 'a' in 'Pandas':
