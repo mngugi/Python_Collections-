@@ -3019,7 +3019,7 @@ while True:
     graph.erase()
 
     # Draw the elements of the flowchart
-    for element, position in elements.items():
+    for element, position in elementsitems():
         graph.draw_text(element, position, font='Arial 12')
         graph.draw_rectangle((position[0] - 50, position[1] - 20), (position[0] + 50, position[1] + 20))
 
