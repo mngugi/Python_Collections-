@@ -173,7 +173,7 @@ ci = 2.5*6.5
 print('Answers',  c, ',', ci)
 
 #Division examples
-print(" ---- Division  d = ( 9/2.5 ) and di = (0.75/0.5) ---- ")
+print(" ---- Division  d = ( 9/2.5 ) and di = (0.75/0.5) ----")
 d = ( 9/2.5 )
 di = (0.75/0.5)
 print('Answers', d , ',' , di)
